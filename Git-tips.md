@@ -1,1 +1,1 @@
-## Git: refname 'master' is ambiguous
+### Git: refname 'branch' is ambiguous
